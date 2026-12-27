@@ -1,0 +1,16 @@
+M L.Share (Medo Local Share)
+Copyright (c) 2026 Mohammad Salem (MEDO). All rights reserved.
+https://mohammadsalem-7.github.io/me/
+
+You may download and use the official releases of this software free of charge
+for personal use.
+
+Without prior written permission from the copyright holder, you may not copy,
+modify, redistribute, sell, or re-brand this software or its source code, or
+use the names "M L.Share", "Medo Local Share" or the logo.
+
+Third-party components remain under their own licenses; see
+THIRD-PARTY-NOTICES.txt. Nothing here limits the rights they grant.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS
+NOT LIABLE FOR ANY DAMAGE OR DATA LOSS ARISING FROM ITS USE.
