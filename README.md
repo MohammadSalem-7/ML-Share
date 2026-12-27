@@ -13,7 +13,7 @@ Local network file sharing for Windows, with a browser interface for phones.
 - الرفع للكمبيوتر على أجزاء، مع مراجعة كل جزء بـ SHA-256 واستكمال لو اتقطع.
 - اختيار فولدر الحفظ، واسمك اللي بيظهر للناس.
 - زر لمنع البرنامج من الإنترنت عن طريق Windows Firewall.
-- تنبيه لما ينزل إصدار جديد.
+- تنبيه لما بعمل إصدار جديد.
 
 ## التثبيت
 1. نزّل `Setup` من صفحة [Releases](https://github.com/mohammadsalem-7/ML-Share/releases).
